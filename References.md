@@ -1,0 +1,1 @@
+[Computer Vision System for Automatic Plant Species Identification](http://neerajkumar.org/papers/nk_eccv2012_leafsnap.pdf)
